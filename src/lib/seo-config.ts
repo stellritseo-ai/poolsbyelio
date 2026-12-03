@@ -76,7 +76,7 @@ export const SITE_CONFIG = {
   ],
   defaultOgImage: "/assets/og-default.jpg",
   /** Bump when site content materially changes (used by the sitemap). */
-  lastUpdated: "2026-11-28",
+  lastUpdated: "2026-12-03",
 };
 
 interface PageSeoOptions {

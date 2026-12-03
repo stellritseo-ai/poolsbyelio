@@ -252,5 +252,163 @@ export const localPages: ContentPageData[] = [
     },
     sitemapPriority: 0.85,
   },
+
+  {
+    slug: "pool-builders-belle-meade-tn",
+    path: "/pool-builders-belle-meade-tn",
+    kind: "local",
+    metaTitle: "Luxury Pool Builders in Belle Meade & Green Hills",
+    metaDescription:
+      "Custom gunite pools, vanishing edges, pool houses and stone water features for Belle Meade, Forest Hills, Green Hills and Oak Hill estates in Nashville, TN.",
+    keywords: [
+      "pool builders Belle Meade TN",
+      "luxury pool builders Green Hills Nashville",
+      "custom pools Forest Hills Oak Hill TN",
+      "estate gunite pool builder Belle Meade",
+    ],
+    eyebrow: "Belle Meade • Forest Hills • Green Hills",
+    h1: "Luxury Custom Pool Builders in Belle Meade, Forest Hills & Green Hills",
+    intro:
+      "Homes in Belle Meade, Forest Hills, Green Hills and Oak Hill combine timeless estate architecture, mature tree canopies, limestone terrain and strict local codes. Pools By Elio builds custom gunite pools and outdoor living environments tailored specifically to Nashville's premier residential neighborhoods.",
+    heroImage: { src: "/assets/banner1.png", alt: ALT.nightPool },
+    breadcrumbs: [HOME, { name: "Belle Meade & Green Hills", path: "/pool-builders-belle-meade-tn" }],
+    keyFacts: [
+      { label: "Neighborhoods", value: "Belle Meade, Forest Hills, Green Hills, Oak Hill" },
+      { label: "From Nashville HQ", value: "15–18 minutes" },
+      { label: "Supervision", value: "Co-founder Jonathan Elio Rodriguez on site" },
+      { label: "Custom gunite pools start at", value: "$140,000+" },
+    ],
+    sections: [
+      {
+        id: "estate-architecture",
+        heading: "Designing for Belle Meade and Forest Hills properties",
+        paragraphs: [
+          "Estate properties along West End, Belle Meade Boulevard, Tyne Boulevard and Hillsboro Pike demand proportion and restraint—whether pairing a formal rectangular reflecting pool with historic brick and limestone or engineering a terraced vanishing-edge pool on a wooded Forest Hills slope.",
+        ],
+        bullets: [
+          "Formal geometric and reflecting-style pools matched to classic or modern architecture",
+          "Hillside vanishing-edge pools engineered for wooded Forest Hills and Oak Hill slopes",
+          "Compact custom plunge and cocktail pools for tighter Green Hills infill lots",
+          "Hand-laid natural stone coping, pool houses, outdoor kitchens and masonry fireplaces",
+          "Discreet equipment placement and whisper-quiet variable-speed hydraulics",
+        ],
+      },
+      {
+        id: "local-codes",
+        heading: "Navigating satellite-city codes, trees and setbacks",
+        paragraphs: [
+          "Belle Meade, Forest Hills and Oak Hill maintain independent municipal boards alongside Metro Nashville / Davidson County rules governing setbacks, impervious-surface ratios, stormwater detention and tree protection. Evaluating those constraints before finalizing your 3D design prevents costly revisions during permitting.",
+        ],
+      },
+      {
+        id: "estate-care",
+        heading: "Trusted by Nashville estate managers and homeowners",
+        paragraphs: [
+          "Our in-house crew protects surrounding landscaping, driveways and mature trees throughout construction—leaving a clean job site and a pool built to commercial-grade hydraulic standards. Read feedback from Nashville estate managers and homeowners on our reviews page.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do you build pools inside the City of Belle Meade and Forest Hills?",
+        a: "Yes. Belle Meade, Forest Hills, Oak Hill and Green Hills are core neighborhoods within our primary Nashville service area, 15 to 18 minutes from our headquarters.",
+      },
+      {
+        q: "Can you build a pool on a steep wooded Forest Hills lot?",
+        a: "Yes. Sloped lots with limestone rock ledges require careful site engineering, drainage and retaining structures, which we evaluate during your on-site consultation.",
+      },
+      {
+        q: "What options work for smaller lots in Green Hills?",
+        a: "Custom gunite plunge pools, cocktail pools and narrow lap pools fit compact setbacks cleanly while leaving room for patios and landscaping.",
+      },
+    ],
+    related: pick("geometric", "plunge", "infinity", "guideHillside", "nashville", "brentwood"),
+    cta: {
+      heading: "Schedule a private on-site consultation",
+      body: "Call (615) 568-3154 to meet Jonathan Elio Rodriguez on your Belle Meade, Forest Hills or Green Hills property.",
+      ...localCta,
+    },
+    serviceSchema: {
+      name: "Luxury Custom Pool Construction in Belle Meade, Forest Hills & Green Hills",
+      description:
+        "Bespoke gunite pools, vanishing edges, plunge pools and outdoor living spaces for Belle Meade, Forest Hills, Green Hills and Oak Hill, TN.",
+    },
+    sitemapPriority: 0.85,
+  },
+
+  {
+    slug: "pool-builders-hendersonville-mt-juliet-tn",
+    path: "/pool-builders-hendersonville-mt-juliet-tn",
+    kind: "local",
+    metaTitle: "Pool Builders in Hendersonville & Mt. Juliet, TN",
+    metaDescription:
+      "Custom gunite pools, lake-view vanishing edges, spas and backyard living in Hendersonville, Mount Juliet, Gallatin and Sumner & Wilson Counties, TN.",
+    keywords: [
+      "pool builders Hendersonville TN",
+      "pool builders Mount Juliet TN",
+      "custom gunite pools Sumner County Wilson County",
+      "Old Hickory Lake infinity pool builder",
+    ],
+    eyebrow: "Sumner & Wilson Counties",
+    h1: "Custom Pool Builders in Hendersonville & Mount Juliet, TN",
+    intro:
+      "Properties around Old Hickory Lake, Percy Priest Lake, Hendersonville, Mount Juliet and Gallatin offer generous lot sizes and scenic water views. Pools By Elio designs and builds custom gunite pools, vanishing edges, spas and complete outdoor living retreats across Sumner and Wilson Counties.",
+    heroImage: { src: "/assets/banner2.png", alt: ALT.lakePool },
+    breadcrumbs: [HOME, { name: "Hendersonville & Mt. Juliet", path: "/pool-builders-hendersonville-mt-juliet-tn" }],
+    keyFacts: [
+      { label: "Counties", value: "Sumner County & Wilson County" },
+      { label: "Communities", value: "Hendersonville, Mount Juliet, Gallatin, Lebanon" },
+      { label: "From Nashville HQ", value: "20–25 minutes" },
+      { label: "Custom gunite pools start at", value: "$140,000+" },
+    ],
+    sections: [
+      {
+        id: "lake-and-estate",
+        heading: "Pools designed for lakeside and suburban Middle TN living",
+        paragraphs: [
+          "From lakeside estates in Hendersonville overlooking Old Hickory Lake to spacious family properties in Mount Juliet and Gallatin, custom gunite gives you full freedom to frame lake views, incorporate large sun shelves for family gatherings, and add swim-up bars, waterfalls and covered cabanas.",
+        ],
+        bullets: [
+          "Vanishing-edge (infinity) pools framing Old Hickory Lake and hillside views",
+          "Spacious freeform and geometric family pools with Baja ledges and attached spas",
+          "Outdoor kitchens, swim-up bars, fire pits and shaded pool pavilions",
+          "Natural stone waterfalls, rock grottos and smartphone pool automation",
+        ],
+      },
+      {
+        id: "permitting",
+        heading: "Local site planning in Sumner and Wilson Counties",
+        paragraphs: [
+          "Lakefront parcels and newer planned communities in Hendersonville and Mount Juliet can involve shoreline buffers, county/municipal permits and HOA architectural review. We review your property boundaries, elevation and utility layout on site before finalizing plans.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do you build custom gunite pools in Hendersonville and Mount Juliet?",
+        a: "Yes. Both Hendersonville and Mount Juliet are within 20 to 25 minutes of our Nashville headquarters and are core parts of our regular service area.",
+      },
+      {
+        q: "Can you build a vanishing-edge pool overlooking Old Hickory Lake?",
+        a: "Yes. Lake-view and sloped shoreline lots are ideal settings for infinity-edge pools, subject to local setbacks and shoreline regulations reviewed during your site visit.",
+      },
+      {
+        q: "Do you also serve Gallatin and Lebanon?",
+        a: "Yes. We serve Gallatin, Lebanon, Goodlettsville and surrounding Sumner and Wilson County communities.",
+      },
+    ],
+    related: pick("infinity", "pools", "backyard", "nashville", "areas", "quote"),
+    cta: {
+      heading: "Start your Hendersonville or Mount Juliet pool project",
+      body: "Call (615) 568-3154 or request a consultation to walk your property with our Nashville team.",
+      ...localCta,
+    },
+    serviceSchema: {
+      name: "Custom Pool Construction in Hendersonville & Mount Juliet, TN",
+      description:
+        "Custom gunite swimming pools, lake-view infinity edges, spas and outdoor living in Hendersonville, Mount Juliet, Gallatin and Sumner & Wilson Counties, TN.",
+    },
+    sitemapPriority: 0.8,
+  },
 ];
 

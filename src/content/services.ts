@@ -558,6 +558,314 @@ export const servicePages: ContentPageData[] = [
     },
     sitemapPriority: 0.85,
   },
+
+  /* ---------------------------------------------------------------- */
+  {
+    slug: "geometric-modern-pools",
+    path: "/geometric-modern-pools",
+    kind: "service",
+    metaTitle: "Geometric & Modern Gunite Pools Nashville, TN",
+    metaDescription:
+      "Architectural geometric, modern and perimeter-overflow (knife-edge) custom gunite pools in Nashville, Belle Meade, Brentwood and Franklin, TN.",
+    keywords: [
+      "geometric swimming pools Nashville TN",
+      "modern gunite pool builder Nashville",
+      "perimeter overflow pool Tennessee",
+      "knife edge Lautner edge pool Nashville",
+    ],
+    eyebrow: "Architectural Pool Styles",
+    h1: "Geometric & Modern Custom Gunite Pools in Nashville, TN",
+    intro:
+      "Geometric pools use crisp straight lines, symmetrical proportions and clean material transitions to extend contemporary and transitional home architecture straight into the yard. Pools By Elio builds custom geometric and perimeter-overflow gunite pools in-house across Nashville, Belle Meade, Brentwood and Franklin.",
+    heroImage: { src: "/assets/banner2.png", alt: LAKE_POOL_ALT },
+    breadcrumbs: [HOME, SERVICES, { name: "Geometric & Modern Pools", path: "/geometric-modern-pools" }],
+    keyFacts: [
+      { label: "Construction", value: "Custom monolithic gunite" },
+      { label: "Edge styles", value: "Standard coping, zero-edge, knife-edge / perimeter overflow" },
+      { label: "Custom gunite pools start at", value: "$140,000+" },
+      { label: "Serving", value: "Nashville, Belle Meade, Franklin & Brentwood" },
+    ],
+    sections: [
+      {
+        id: "defining-features",
+        heading: "What defines a modern geometric pool",
+        paragraphs: [
+          "Unlike organic freeform lagoons, a geometric pool relies on visual precision: true 90-degree corners, aligned axes with the home's windows or doorways, and uncluttered decking. Every millimeter of tile alignment and coping level shows, which makes structural accuracy during rebar, gunite and masonry work critical.",
+        ],
+        bullets: [
+          "Rectangular, L-shaped and stepped linear layouts aligned to home architecture",
+          "Flush or raised geometric spillover spas with sleek weir walls",
+          "Integrated Baja tanning ledges, wide entry steps and recessed bench seating",
+          "Perimeter-overflow (knife-edge / Lautner-edge) options where water sits mirror-flush with the deck",
+          "Large-format porcelain, travertine, limestone or poured-in-place architectural concrete decking",
+        ],
+      },
+      {
+        id: "perimeter-overflow",
+        heading: "Perimeter-overflow (knife-edge) vs. traditional coping",
+        paragraphs: [
+          "In a perimeter-overflow or Lautner-edge pool, water flows evenly over all sides into a narrow hidden slot channel around the deck, creating a glassy mirror surface. Like an infinity edge, it requires a dedicated surge tank, precise level tolerances across the entire perimeter and carefully sized recirculation hydraulics.",
+          "Traditional flush coping offers a cleaner budget and simpler day-to-day water balance while preserving sharp contemporary geometry. We help you weigh both options against your property and goals during design.",
+        ],
+      },
+      {
+        id: "materials",
+        heading: "Finishes and features that pair well with modern lines",
+        bullets: [
+          "Glass mosaic or large-format porcelain waterline tile",
+          "Dark or mid-tone quartz and pebble interior finishes for a deep reflective water color",
+          "Linear brass or stainless scuppers, laminar deck jets and sunken fire bowls",
+          "Smartphone automation coordinating variable-speed pumps, heaters and LED scenes",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Are geometric pools easier to pair with automatic pool covers?",
+        a: "Yes. Rectangular geometric shapes are the easiest layout for recessed automatic safety covers, because the track runs straight along parallel walls without irregular curves.",
+      },
+      {
+        q: "Can a modern geometric pool fit a historic Belle Meade or traditional Franklin home?",
+        a: "Yes. Classic rectangular reflecting-style pools have paired with traditional brick, limestone and Southern estate architecture for generations—material choice (stone coping, muted tile, crisp landscaping) ties the pool to the home.",
+      },
+      {
+        q: "What is the difference between a perimeter-overflow pool and an infinity pool?",
+        a: "An infinity pool spills water over one or more open sides toward a view; a perimeter-overflow (knife-edge) pool spills evenly around all sides into a narrow slot flush with the deck for a mirror effect.",
+      },
+    ],
+    related: pick("infinity", "guideOverflow", "plunge", "lap", "belleMeade", "quote"),
+    cta: {
+      heading: "Design a geometric pool tailored to your home's architecture",
+      body: "Request a consultation and 3D design walkthrough with our Nashville in-house crew.",
+      primaryLabel: "Request a Consultation",
+      primaryHref: "/quote",
+    },
+    serviceSchema: {
+      name: "Geometric & Modern Gunite Pool Construction",
+      description:
+        "Custom geometric, modern and perimeter-overflow gunite swimming pools in Nashville, Belle Meade, Franklin and Brentwood, TN.",
+    },
+    sitemapPriority: 0.85,
+  },
+
+  /* ---------------------------------------------------------------- */
+  {
+    slug: "plunge-cocktail-pools",
+    path: "/plunge-cocktail-pools",
+    kind: "service",
+    metaTitle: "Custom Plunge & Cocktail Pools Nashville, TN",
+    metaDescription:
+      "Custom gunite plunge pools and cocktail pools for compact urban lots in Nashville, Green Hills, Belle Meade, Franklin and Brentwood, TN.",
+    keywords: [
+      "plunge pool builder Nashville TN",
+      "cocktail pool Nashville Tennessee",
+      "small backyard inground pool Nashville",
+      "custom spool builder Brentwood Franklin",
+    ],
+    eyebrow: "Compact Luxury Pools",
+    h1: "Custom Gunite Plunge Pools & Cocktail Pools in Nashville, TN",
+    intro:
+      "You do not need an acre of land to enjoy a custom gunite pool. Plunge pools and cocktail pools deliver year-round lounging, cooling off and heated hydrotherapy in a compact architectural footprint—ideal for tighter urban Nashville lots, courtyard homes and garden retreats.",
+    heroImage: { src: "/assets/banner1.png", alt: NIGHT_POOL_ALT },
+    breadcrumbs: [HOME, SERVICES, { name: "Plunge & Cocktail Pools", path: "/plunge-cocktail-pools" }],
+    keyFacts: [
+      { label: "Also known as", value: "Cocktail pools, spools (spa + pool)" },
+      { label: "Ideal lots", value: "Urban Nashville, Green Hills, courtyards & tight setbacks" },
+      { label: "Heating", value: "Fast heat-up for multi-season use" },
+    ],
+    sections: [
+      {
+        id: "why-plunge",
+        heading: "Why custom gunite plunge pools are growing across Nashville",
+        paragraphs: [
+          "Across Green Hills, Belle Meade, Sylvan Park, 12South and walkable Franklin neighborhoods, strict setback lines and impervious-surface limits often leave too little room for a 40-foot swimming pool. A custom-formed gunite plunge pool is shaped to the exact buildable envelope while leaving space for patios, greenery and outdoor seating.",
+        ],
+        bullets: [
+          "Built-in wrap-around bench seating for relaxing and entertaining",
+          "Optional hydrotherapy jets and high-efficiency heating for cool-weather use (spool design)",
+          "Faster water heating and lower chemical volume than oversized pools",
+          "Architectural water walls, sheer descents or copper scuppers that add sound without eating deck space",
+          "Full smartphone automation for lighting, temperature and jets",
+        ],
+      },
+      {
+        id: "gunite-vs-precast",
+        heading: "Custom gunite vs. precast concrete plunge tubs",
+        paragraphs: [
+          "Precast plunge tubs require heavy crane access over the house or power lines and come in fixed box dimensions. A custom gunite plunge pool is formed on site by our in-house crew—so it fits tight urban gate access, matches unusual lot angles, and integrates custom benches, steps, tile and stone coping seamlessly.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can a plunge pool be heated like a hot tub in winter?",
+        a: "Yes. With a properly sized heater, automation and optional hydrotherapy jets, many plunge pools function as refreshing pools in July and warm soaking spas in autumn and winter.",
+      },
+      {
+        q: "How much backyard space do I need for a custom plunge pool?",
+        a: "Because gunite is custom-shaped, plunge pools can be tailored to compact courtyards while honoring local setbacks, utility easements and equipment placement. An on-site walkthrough confirms what fits your lot.",
+      },
+      {
+        q: "Are plunge pools built with the same structural quality as full-size pools?",
+        a: "Yes. Pools By Elio builds plunge and cocktail pools with the same reinforced steel rebar grid, pneumatic gunite shell and commercial-grade hydraulics as our full-scale pools.",
+      },
+    ],
+    related: pick("geometric", "spas", "belleMeade", "nashville", "gunite", "quote"),
+    cta: {
+      heading: "Make the most of a compact Nashville backyard",
+      body: "Schedule a site visit and we will measure setbacks, access and layout options for a custom plunge or cocktail pool.",
+      primaryLabel: "Request a Consultation",
+      primaryHref: "/quote",
+    },
+    serviceSchema: {
+      name: "Custom Gunite Plunge & Cocktail Pool Construction",
+      description:
+        "Design and construction of custom gunite plunge pools and cocktail pools for compact yards in Nashville, Franklin and Brentwood, TN.",
+    },
+    sitemapPriority: 0.85,
+  },
+
+  /* ---------------------------------------------------------------- */
+  {
+    slug: "lap-pools",
+    path: "/lap-pools",
+    kind: "service",
+    metaTitle: "Custom Gunite Lap Pools in Nashville, TN",
+    metaDescription:
+      "Custom inground gunite lap pools in Nashville, Franklin and Brentwood, TN. Streamlined swimming lanes engineered for fitness and narrow estate lots.",
+    keywords: [
+      "lap pool builders Nashville TN",
+      "custom inground lap pool Tennessee",
+      "exercise swimming pool construction Brentwood Franklin",
+    ],
+    eyebrow: "Fitness & Linear Architecture",
+    h1: "Custom Inground Lap Pools in Nashville, Tennessee",
+    intro:
+      "A custom gunite lap pool pairs low-impact daily fitness with dramatic linear architecture. Whether stretched along a narrow side yard or anchored beside an estate pool house, Pools By Elio builds precision lap pools engineered for real swimming.",
+    heroImage: { src: "/assets/service1.png", alt: LAKE_POOL_ALT },
+    breadcrumbs: [HOME, SERVICES, { name: "Custom Lap Pools", path: "/lap-pools" }],
+    keyFacts: [
+      { label: "Design focus", value: "Straight swimming lanes & unobtrusive entry steps" },
+      { label: "Optional upgrades", value: "Swim-jet current systems, heaters & auto covers" },
+      { label: "Construction", value: "Custom reinforced gunite" },
+    ],
+    sections: [
+      {
+        id: "engineering",
+        heading: "Designing a lap pool for real swimmers",
+        bullets: [
+          "Consistent swimming depth and clear vertical turn walls at both ends",
+          "Recessed corner or side entry steps so nothing obstructs the swimming lane",
+          "Optional inlaid tile lane markers and wall targets",
+          "High-efficiency heat pumps or gas heaters to extend the Tennessee swim season",
+          "Clean compatibility with recessed automatic covers to retain heat and reduce debris",
+        ],
+      },
+      {
+        id: "narrow-lots",
+        heading: "Ideal for narrow setbacks and estate sight lines",
+        paragraphs: [
+          "Because lap pools are long and narrow, they often unlock long strips of yard that cannot hold a wide freeform pool—while creating a striking architectural reflecting corridor viewed from the home.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long should a residential lap pool be?",
+        a: "Many residential lap pools range from 40 to 75 feet depending on yard length, though shorter pools can incorporate swim-current jets for continuous resistance swimming. We size the lane to your lot and swimming goals.",
+      },
+      {
+        q: "Can a lap pool include a relaxing spa or tanning ledge?",
+        a: "Yes. Many homeowners add a side alcove sun shelf or an attached spillover spa at one end so the entire family enjoys the pool alongside daily lap swimming.",
+      },
+    ],
+    related: pick("geometric", "spas", "gunite", "technology", "pools", "quote"),
+    cta: {
+      heading: "Plan a custom lap pool for your property",
+      body: "Call (615) 568-3154 or request a consultation to evaluate your yard dimensions and design options.",
+      primaryLabel: "Request a Consultation",
+      primaryHref: "/quote",
+    },
+    serviceSchema: {
+      name: "Custom Gunite Lap Pool Construction",
+      description:
+        "Design and construction of custom inground gunite lap pools in Nashville and Middle Tennessee.",
+    },
+    sitemapPriority: 0.8,
+  },
+
+  /* ---------------------------------------------------------------- */
+  {
+    slug: "custom-spas-hot-tubs",
+    path: "/custom-spas-hot-tubs",
+    kind: "service",
+    metaTitle: "Custom Inground Spas & Pool-Spa Combos Nashville",
+    metaDescription:
+      "Custom gunite inground spas, raised spillover spas and integrated pool-and-spa combinations built in-house in Nashville, Franklin and Brentwood, TN.",
+    keywords: [
+      "custom inground spa builder Nashville TN",
+      "pool and spa combinations Franklin Brentwood",
+      "spillover spa construction Tennessee",
+      "custom gunite hot tub Nashville",
+    ],
+    eyebrow: "Hydrotherapy & Year-Round Comfort",
+    h1: "Custom Inground Spas & Pool-Spa Combinations in Nashville, TN",
+    intro:
+      "A custom gunite spa turns a seasonal swimming pool into a four-season backyard sanctuary. Pools By Elio builds raised spillover spas, flush perimeter-overflow spas and standalone inground spas tailored to your exact seating ergonomics, jet placement and masonry style.",
+    heroImage: { src: "/assets/banner1.png", alt: NIGHT_POOL_ALT },
+    breadcrumbs: [HOME, SERVICES, { name: "Custom Spas & Hot Tubs", path: "/custom-spas-hot-tubs" }],
+    keyFacts: [
+      { label: "Configurations", value: "Raised spillover, flush/zero-edge, standalone" },
+      { label: "Controls", value: "Smartphone pre-heating, jets & lighting" },
+      { label: "Execution", value: "Built in-house with matching pool stone & tile" },
+    ],
+    sections: [
+      {
+        id: "styles",
+        heading: "Custom inground spa styles we build",
+        bullets: [
+          "Raised spillover spas: elevated 12–18 inches above pool waterline with natural stone veneer and a soothing sheet spillway into the pool",
+          "Flush integrated spas: level with the pool deck for crisp modern symmetry and uninterrupted sight lines",
+          "Perimeter-overflow spas: 360-degree glass-tile overflow walls creating a jewel-box architectural focal point",
+          "Standalone inground gunite spas: permanent stone-and-tile spas for decks, terraces and compact spaces",
+        ],
+      },
+      {
+        id: "ergonomics",
+        heading: "Comfort, hydraulics and year-round use",
+        paragraphs: [
+          "Unlike fiberglass portable tubs, a custom gunite spa is sculpted around comfortable bench depths, targeted jet elevations for shoulders and lower backs, and dedicated air-blower hydraulics. Paired with smartphone automation, you can start heating the spa on your drive home and step into warm water minutes after arriving.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is it better to build the spa at the same time as the pool?",
+        a: "Yes. Building an attached spa during initial pool construction shares excavation, steel, gunite, gas, electrical and automation infrastructure—saving time and keeping tile and stone perfectly matched.",
+      },
+      {
+        q: "Can I use my custom spa during Nashville winters?",
+        a: "Yes. With freeze-protection automation and a dedicated heater, integrated gunite spas can be heated and enjoyed throughout fall and winter in Tennessee.",
+      },
+      {
+        q: "Can you add a custom spa to my existing gunite pool?",
+        a: "Often yes, depending on your existing shell, deck layout and equipment pad. See our pool remodeling page or request an on-site assessment.",
+      },
+    ],
+    related: pick("pools", "plunge", "technology", "remodel", "guideCost", "quote"),
+    cta: {
+      heading: "Add year-round hydrotherapy to your backyard",
+      body: "Request a consultation to explore raised spillover, flush or standalone custom gunite spa designs.",
+      primaryLabel: "Request a Consultation",
+      primaryHref: "/quote",
+    },
+    serviceSchema: {
+      name: "Custom Inground Spa & Pool-Spa Construction",
+      description:
+        "Design and construction of custom gunite inground spas and integrated pool-spa combinations in Nashville, Franklin and Brentwood, TN.",
+    },
+    sitemapPriority: 0.85,
+  },
 ];
 
 export const _imageAlts = { NIGHT_POOL_ALT };

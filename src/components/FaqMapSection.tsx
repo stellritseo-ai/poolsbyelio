@@ -342,7 +342,15 @@ export default function FaqMapSection() {
                           ? "/pool-builders-franklin-tn"
                           : loc.name === "Brentwood, TN"
                             ? "/pool-builders-brentwood-tn"
-                            : "/areas-we-serve";
+                            : loc.name === "Belle Meade, TN" ||
+                                loc.name === "Green Hills, TN" ||
+                                loc.name === "Forest Hills, TN" ||
+                                loc.name === "Oak Hill, TN"
+                              ? "/pool-builders-belle-meade-tn"
+                              : loc.name === "Hendersonville, TN" ||
+                                  loc.name === "Mount Juliet, TN"
+                                ? "/pool-builders-hendersonville-mt-juliet-tn"
+                                : "/areas-we-serve";
                     return (
                       <Link
                         key={idx}

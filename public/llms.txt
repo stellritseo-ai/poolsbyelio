@@ -31,7 +31,11 @@
 ## Residential & Commercial Service Pages
 - [Custom Pools & Spas](https://www.poolsbyelio.net/pools-and-spas): Inground pools, lap pools, freeform pools, vanishing edges and spas
 - [Gunite Pool Construction](https://www.poolsbyelio.net/gunite-pool-construction): How gunite shells are engineered and built on Middle Tennessee sites
+- [Geometric & Modern Pools](https://www.poolsbyelio.net/geometric-modern-pools): Clean architectural lines, perimeter-overflow (knife-edge / Lautner-edge) pools and contemporary stone decking
 - [Infinity Edge Pools](https://www.poolsbyelio.net/infinity-edge-pools): Vanishing-edge pool design, catch basins and site requirements
+- [Plunge & Cocktail Pools](https://www.poolsbyelio.net/plunge-cocktail-pools): Compact custom gunite pools and spools for urban Nashville and courtyard lots
+- [Custom Lap Pools](https://www.poolsbyelio.net/lap-pools): Streamlined inground gunite lap pools for fitness swimming and narrow lots
+- [Custom Spas & Pool-Spa Combinations](https://www.poolsbyelio.net/custom-spas-hot-tubs): Raised spillover spas, flush hydrotherapy spas and standalone inground spas
 - [Pool Remodeling & Repair](https://www.poolsbyelio.net/pool-remodeling): Resurfacing, tile and coping, equipment modernization and structural repairs
 - [Water Features](https://www.poolsbyelio.net/water-features): Natural stone waterfalls, grottos, sheer descents, scuppers and deck jets
 - [Pool Technology & Automation](https://www.poolsbyelio.net/technology): Smartphone pool controls, variable-speed pumps and water treatment
@@ -44,8 +48,10 @@
 ## Local Service Area Pages
 - [Areas We Serve](https://www.poolsbyelio.net/areas-we-serve): Greater Nashville & Middle Tennessee coverage (approx. 50-mile radius)
 - [Pool Builders in Nashville, TN](https://www.poolsbyelio.net/pool-builders-nashville-tn): Residential and commercial pool construction in Nashville, Belle Meade, Green Hills, Forest Hills and Oak Hill
+- [Pool Builders in Belle Meade, Forest Hills & Green Hills](https://www.poolsbyelio.net/pool-builders-belle-meade-tn): Estate custom gunite pools, vanishing edges and compact plunge pools for Nashville's premier enclaves
 - [Pool Builders in Franklin, TN](https://www.poolsbyelio.net/pool-builders-franklin-tn): Custom gunite pools for Franklin and Williamson County lots
 - [Pool Builders in Brentwood, TN](https://www.poolsbyelio.net/pool-builders-brentwood-tn): Custom pools, pool houses and outdoor living in Brentwood
+- [Pool Builders in Hendersonville & Mount Juliet, TN](https://www.poolsbyelio.net/pool-builders-hendersonville-mt-juliet-tn): Lakeside vanishing edges and custom pools across Sumner and Wilson Counties
 
 ## Documented Project Pages
 - [Sound Waves at Gaylord Opryland](https://www.poolsbyelio.net/projects/sound-waves-gaylord-opryland): Commercial lazy river project in Nashville
@@ -57,6 +63,8 @@
 - [Custom Pool Cost in Nashville](https://www.poolsbyelio.net/resources/custom-pool-cost-nashville): Cost drivers and how to compare proposals
 - [Pool Construction Timeline](https://www.poolsbyelio.net/resources/pool-construction-timeline): Build stages in order and schedule factors
 - [How to Choose a Pool Contractor in Tennessee](https://www.poolsbyelio.net/resources/how-to-choose-a-pool-contractor-tennessee): 7-step contractor vetting checklist
+- [Hillside & Sloped-Lot Pool Construction in Middle Tennessee](https://www.poolsbyelio.net/resources/sloped-lot-hillside-pool-construction-tennessee): Engineering gunite shells for slopes, limestone ledge, retaining walls and drainage
+- [Infinity Edge vs. Perimeter Overflow (Knife-Edge) Pools](https://www.poolsbyelio.net/resources/infinity-edge-vs-perimeter-overflow-pools): Side-by-side comparison of vanishing-edge and Lautner-edge engineering
 
 ## Extended Reference
 - [Full Machine-Readable Summary](https://www.poolsbyelio.net/llms-full.txt)

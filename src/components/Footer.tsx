@@ -31,14 +31,15 @@ export default function Footer() {
     { label: "All Services Hub", href: "/services" },
     { label: "Custom Pools & Spas", href: "/pools-and-spas" },
     { label: "Gunite Pool Construction", href: "/gunite-pool-construction" },
+    { label: "Geometric & Modern Pools", href: "/geometric-modern-pools" },
     { label: "Infinity Edge Pools", href: "/infinity-edge-pools" },
+    { label: "Plunge & Cocktail Pools", href: "/plunge-cocktail-pools" },
+    { label: "Custom Lap Pools", href: "/lap-pools" },
+    { label: "Custom Spas & Hot Tubs", href: "/custom-spas-hot-tubs" },
     { label: "Pool Remodeling & Repair", href: "/pool-remodeling" },
     { label: "Water Features & Waterfalls", href: "/water-features" },
-    { label: "Pool Technology & Automation", href: "/technology" },
     { label: "Backyard Living & Cabanas", href: "/backyard-concepts" },
-    { label: "Commercial Pools & Water Parks", href: "/commercial-pool-construction" },
-    { label: "Lazy River Construction", href: "/lazy-river-construction" },
-    { label: "Architectural Fountains", href: "/fountains" },
+    { label: "Commercial Pools & Lazy Rivers", href: "/commercial-pool-construction" },
   ];
 
   const quickLinks = [
@@ -48,23 +49,28 @@ export default function Footer() {
     { label: "Our Projects", href: "/projects" },
     { label: "Before & After Gallery", href: "/before-after" },
     { label: "Customer Reviews", href: "/reviews" },
+    { label: "Pool Technology", href: "/technology" },
+    { label: "Architectural Fountains", href: "/fountains" },
     { label: "Pool Construction FAQ", href: "/faq" },
     { label: "Guides & Resources", href: "/resources" },
-    { label: "Areas We Serve", href: "/areas-we-serve" },
     { label: "Request A Quote", href: "/quote" },
     { label: "Contact Us", href: "/contact" },
   ];
 
   const serviceAreaLinks = [
     { label: "Nashville, TN", href: "/pool-builders-nashville-tn" },
+    { label: "Belle Meade & Green Hills", href: "/pool-builders-belle-meade-tn" },
     { label: "Franklin, TN", href: "/pool-builders-franklin-tn" },
     { label: "Brentwood, TN", href: "/pool-builders-brentwood-tn" },
+    { label: "Hendersonville & Mt. Juliet", href: "/pool-builders-hendersonville-mt-juliet-tn" },
     { label: "All Middle TN Areas", href: "/areas-we-serve" },
   ];
 
   const resourceLinks = [
     { label: "Pool Cost in Nashville", href: "/resources/custom-pool-cost-nashville" },
     { label: "Gunite vs. Fiberglass", href: "/resources/gunite-vs-fiberglass-pools" },
+    { label: "Hillside & Sloped-Lot Pools", href: "/resources/sloped-lot-hillside-pool-construction-tennessee" },
+    { label: "Infinity vs. Perimeter Overflow", href: "/resources/infinity-edge-vs-perimeter-overflow-pools" },
     { label: "Build Timeline", href: "/resources/pool-construction-timeline" },
     { label: "Choose a TN Contractor", href: "/resources/how-to-choose-a-pool-contractor-tennessee" },
   ];

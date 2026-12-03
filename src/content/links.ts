@@ -16,6 +16,26 @@ export const LINKS: Record<string, RelatedLink> = {
     href: "/infinity-edge-pools",
     blurb: "How vanishing-edge pools work and what they require from the site and structure.",
   },
+  geometric: {
+    label: "Geometric & Modern Pools",
+    href: "/geometric-modern-pools",
+    blurb: "Clean architectural lines, perimeter-overflow edges and contemporary stone decking.",
+  },
+  plunge: {
+    label: "Plunge & Cocktail Pools",
+    href: "/plunge-cocktail-pools",
+    blurb: "Compact custom gunite pools tailored for urban Nashville and smaller backyards.",
+  },
+  lap: {
+    label: "Custom Lap Pools",
+    href: "/lap-pools",
+    blurb: "Long, streamlined gunite pools engineered for fitness swimming and narrow lots.",
+  },
+  spas: {
+    label: "Custom Spas & Pool-Spa Combos",
+    href: "/custom-spas-hot-tubs",
+    blurb: "Raised spillover spas, flush hydrotherapy spas and integrated pool-spa designs.",
+  },
   remodel: {
     label: "Pool Remodeling & Repair",
     href: "/pool-remodeling",
@@ -106,6 +126,16 @@ export const LINKS: Record<string, RelatedLink> = {
     href: "/pool-builders-brentwood-tn",
     blurb: "Custom pools and outdoor living for Brentwood neighborhoods.",
   },
+  belleMeade: {
+    label: "Pool Builders in Belle Meade & Green Hills",
+    href: "/pool-builders-belle-meade-tn",
+    blurb: "Estate pools for Belle Meade, Forest Hills, Green Hills and Oak Hill.",
+  },
+  lakeCommunities: {
+    label: "Pool Builders in Hendersonville & Mt. Juliet",
+    href: "/pool-builders-hendersonville-mt-juliet-tn",
+    blurb: "Custom pools and lakeside outdoor living across Sumner and Wilson Counties.",
+  },
   quote: {
     label: "Request a Quote",
     href: "/quote",
@@ -130,6 +160,16 @@ export const LINKS: Record<string, RelatedLink> = {
     label: "How to Choose a Pool Contractor",
     href: "/resources/how-to-choose-a-pool-contractor-tennessee",
     blurb: "A checklist for vetting a pool builder in Tennessee.",
+  },
+  guideHillside: {
+    label: "Hillside & Sloped-Lot Pools in TN",
+    href: "/resources/sloped-lot-hillside-pool-construction-tennessee",
+    blurb: "Engineering gunite pools for Middle Tennessee slopes, limestone and drainage.",
+  },
+  guideOverflow: {
+    label: "Infinity vs. Perimeter Overflow Pools",
+    href: "/resources/infinity-edge-vs-perimeter-overflow-pools",
+    blurb: "Compare vanishing-edge and knife-edge / Lautner-edge pool engineering.",
   },
   resources: {
     label: "Pool Guides & Resources",

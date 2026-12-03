@@ -336,5 +336,144 @@ export const guidePages: ContentPageData[] = [
     },
     sitemapPriority: 0.75,
   },
+
+  /* ---------------------------------------------------------------- 5 */
+  {
+    slug: "sloped-lot-hillside-pool-construction-tennessee",
+    path: "/resources/sloped-lot-hillside-pool-construction-tennessee",
+    kind: "guide",
+    metaTitle: "Sloped-Lot & Hillside Pool Construction in TN",
+    metaDescription:
+      "How custom gunite pools are engineered on sloped Middle Tennessee lots with limestone bedrock, retaining walls, drainage and vanishing edges.",
+    keywords: [
+      "sloped yard pool construction Nashville TN",
+      "hillside infinity pool builder Tennessee",
+      "limestone rock excavation pool Franklin Brentwood",
+    ],
+    eyebrow: "Site Engineering Guide",
+    h1: "Hillside & Sloped-Lot Pool Construction in Middle Tennessee",
+    intro:
+      "Some of the most dramatic pools in Brentwood, Franklin, Forest Hills and Leiper's Fork sit on sloped yards that other contractors walk away from. Building safely on a Tennessee hillside comes down to site engineering, rock awareness, retaining structures and stormwater drainage.",
+    heroImage: { src: "/assets/banner2.png", alt: ALT.lakePool },
+    breadcrumbs: [HOME, RESOURCES, { name: "Hillside & Sloped-Lot Pools", path: "/resources/sloped-lot-hillside-pool-construction-tennessee" }],
+    keyFacts: [
+      { label: "Best pool structure", value: "Custom engineered gunite" },
+      { label: "Key local factors", value: "Slope grade, limestone ledge, clay & drainage" },
+      { label: "Published", value: "2026-12-03" },
+    ],
+    article: { datePublished: "2026-12-03", dateModified: "2026-12-03" },
+    sections: [
+      {
+        id: "opportunities",
+        heading: "Why sloped lots often produce the best custom pools",
+        paragraphs: [
+          "Rather than flattening an entire hillside, custom gunite lets the pool work with the elevation change. A drop-off on the far side of the yard creates a natural showcase for a vanishing edge (infinity edge), an exposed stone retaining wall, or a multi-level deck stepping down from the home's main terrace.",
+        ],
+        bullets: [
+          "Vanishing-edge spillways overlooking valleys, tree lines or lakes",
+          "Raised exposed beam walls clad in natural Tennessee fieldstone, limestone or glass tile",
+          "Multi-tier outdoor living zones separating dining, fire pits and sun lounging",
+        ],
+      },
+      {
+        id: "engineering",
+        heading: "Four structural essentials on Middle Tennessee slopes",
+        steps: [
+          { title: "Topographical & soil evaluation", body: "Evaluating elevation drop, subsurface limestone rock ledges and heavy clay soils upfront prevents structural surprises and informs the rebar and footing plan." },
+          { title: "Reinforced exposed walls & structural engineering", body: "When part of a pool shell rises above the natural downhill grade, the exposed beam wall must be engineered to resist outward water pressure—not just backfilled dirt." },
+          { title: "Subsurface & surface stormwater drainage", body: "Water running downhill toward the pool must be intercepted with French drains, swales and deck channel drains so hydrostatic pressure never builds behind the shell or retaining walls." },
+          { title: "Transparent rock-excavation terms", body: "Middle Tennessee limestone can require hydraulic hammering during excavation. Confirm how rock excavation is estimated and billed before breaking ground." },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can a fiberglass pool be installed on a steep sloped lot?",
+        a: "Prefabs rely heavily on uniform surrounding backfill for support, making steep drop-offs difficult without extensive separate retaining walls. Custom reinforced gunite can be structurally engineered directly into the slope.",
+      },
+      {
+        q: "Does building on a slope increase pool cost?",
+        a: "Usually yes, because exposed structural walls, additional steel, retaining structures, drainage and potential rock excavation add engineering and labor. We evaluate your grade on site before writing your proposal.",
+      },
+    ],
+    related: pick("infinity", "gunite", "belleMeade", "franklin", "guideCost", "quote"),
+    cta: {
+      heading: "Have a sloped backyard in Middle Tennessee?",
+      body: "Schedule an on-site evaluation so Jonathan Elio Rodriguez can review your grade, access and design possibilities.",
+      primaryLabel: "Request a Site Visit",
+      primaryHref: "/quote",
+    },
+    sitemapPriority: 0.75,
+  },
+
+  /* ---------------------------------------------------------------- 6 */
+  {
+    slug: "infinity-edge-vs-perimeter-overflow-pools",
+    path: "/resources/infinity-edge-vs-perimeter-overflow-pools",
+    kind: "guide",
+    metaTitle: "Infinity Edge vs. Perimeter Overflow Pools",
+    metaDescription:
+      "Compare vanishing-edge (infinity) pools and perimeter-overflow (knife-edge / Lautner-edge) pools: visual effect, site fit, hydraulics and maintenance.",
+    keywords: [
+      "infinity edge vs perimeter overflow pool",
+      "knife edge Lautner edge pool explained",
+      "vanishing edge pool vs zero edge pool",
+    ],
+    eyebrow: "Architectural Design Guide",
+    h1: "Infinity Edge vs. Perimeter Overflow (Knife-Edge) Pools Explained",
+    intro:
+      "Homeowners designing a modern luxury pool frequently compare infinity-edge (vanishing-edge) pools with perimeter-overflow (knife-edge or Lautner-edge) pools. Both deliver dramatic architectural water surfaces, but they solve different site conditions and visual goals.",
+    heroImage: { src: "/assets/banner1.png", alt: ALT.nightPool },
+    breadcrumbs: [HOME, RESOURCES, { name: "Infinity vs. Perimeter Overflow", path: "/resources/infinity-edge-vs-perimeter-overflow-pools" }],
+    keyFacts: [
+      { label: "Infinity Edge", value: "Best for sloped lots & open views" },
+      { label: "Perimeter Overflow", value: "Best for level lots & mirror-glass look" },
+      { label: "Published", value: "2026-12-03" },
+    ],
+    article: { datePublished: "2026-12-03", dateModified: "2026-12-03" },
+    sections: [
+      {
+        id: "comparison",
+        heading: "Head-to-head comparison",
+        table: {
+          headers: ["Feature", "Infinity / Vanishing Edge", "Perimeter Overflow (Knife-Edge / Lautner-Edge)"],
+          rows: [
+            ["Visual effect", "Water spills over 1–3 open edges, merging into a horizon, valley or lake view", "Water sits completely flush with the deck on all 4 sides like a sheet of mirror glass"],
+            ["Best lot topography", "Sloped or elevated hillside lots with an open vista", "Flat or terraced yards where the pool itself is the architectural centerpiece"],
+            ["Catchment system", "External catch basin located below the vanishing edge wall", "Continuous narrow slot channel encircling the entire pool perimeter into a surge tank"],
+            ["Construction precision", "High — edge weir must be dead-level along the spillway", "Very high — entire 360-degree perimeter must be razor-level for uniform sheet flow"],
+            ["Sound profile", "Audible gentle waterfall cascade into the lower basin", "Whisper-quiet gliding sheet into the recessed deck slot"],
+          ],
+        },
+      },
+      {
+        id: "which-to-choose",
+        heading: "How to decide which edge fits your property",
+        bullets: [
+          "Choose an infinity edge when you have a downhill view (such as Franklin hillsides, Forest Hills ridges or Old Hickory Lake) and want the pool to open outward toward the landscape.",
+          "Choose a perimeter-overflow (knife-edge) design when your yard is relatively level and you want a tranquil, mirror-like architectural focal point directly outside glass doors or a modern pavilion.",
+          "Both systems require experienced gunite tolerances, dedicated surge capacity and automated water-level controls—ask any prospective builder to explain how they handle surge sizing and winterization in Tennessee.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is a Lautner-edge pool?",
+        a: "Named after modernist architect John Lautner, a Lautner-edge (or knife-edge) pool is a perimeter-overflow pool where water glides right up to a razor-thin stone edge and disappears into a narrow hidden slot flush with the surrounding deck.",
+      },
+      {
+        q: "Can a spa also be built with a perimeter overflow?",
+        a: "Yes. Many homeowners pair a conventional or infinity pool with a 360-degree perimeter-overflow glass-tile spa for dramatic architectural impact at a smaller scale.",
+      },
+    ],
+    related: pick("infinity", "geometric", "spas", "guideHillside", "guideCost", "quote"),
+    cta: {
+      heading: "Compare edge designs in 3D on your own property",
+      body: "Request a consultation with Pools By Elio to see whether an infinity edge, perimeter overflow or classic coping suits your lot.",
+      primaryLabel: "Request a Consultation",
+      primaryHref: "/quote",
+    },
+    sitemapPriority: 0.75,
+  },
 ];
 

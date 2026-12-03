@@ -86,7 +86,10 @@ export function GlobalJsonLd() {
       })),
       knowsAbout: [
         "Custom gunite swimming pool construction",
-        "Infinity edge pools",
+        "Geometric, modern and perimeter-overflow (knife-edge) pools",
+        "Infinity edge and hillside sloped-lot pools",
+        "Custom gunite plunge and cocktail pools",
+        "Custom inground lap pools",
         "Pool and spa combinations",
         "Pool remodeling and resurfacing",
         "Water features and waterfalls",
@@ -102,7 +105,11 @@ export function GlobalJsonLd() {
         itemListElement: [
           ["Custom pools and spas", "/pools-and-spas"],
           ["Gunite pool construction", "/gunite-pool-construction"],
+          ["Geometric and modern pools", "/geometric-modern-pools"],
           ["Infinity edge pools", "/infinity-edge-pools"],
+          ["Plunge and cocktail pools", "/plunge-cocktail-pools"],
+          ["Custom lap pools", "/lap-pools"],
+          ["Custom inground spas and hot tubs", "/custom-spas-hot-tubs"],
           ["Pool remodeling", "/pool-remodeling"],
           ["Water features", "/water-features"],
           ["Pool technology and automation", "/technology"],
